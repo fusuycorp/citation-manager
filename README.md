@@ -79,9 +79,9 @@ bun test
 ## 📚 Developer Documentation
 
 For detailed developer setup, standards, and workflow instructions:
-- 📖 [Development & Setup Guide](file:///home/fusuyfusuy/Projects/fusuyfusuy-stuff/citation-manager/docs/DEVELOPMENT.md)
-- 📐 [Coding Standards & Conventions](file:///home/fusuyfusuy/Projects/fusuyfusuy-stuff/citation-manager/docs/CODING_STANDARDS.md)
-- 💬 [Git Commit & Versioning Standards](file:///home/fusuyfusuy/Projects/fusuyfusuy-stuff/citation-manager/docs/COMMIT_STANDARDS.md)
+- 📖 [Development & Setup Guide](docs/DEVELOPMENT.md)
+- 📐 [Coding Standards & Conventions](docs/CODING_STANDARDS.md)
+- 💬 [Git Commit & Versioning Standards](docs/COMMIT_STANDARDS.md)
 
 ---
 
